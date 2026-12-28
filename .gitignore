@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.DS_Store
+supabase/.temp/
+private/
+*.sqlite*
+*.dump
